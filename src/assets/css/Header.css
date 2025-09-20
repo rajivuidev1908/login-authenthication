@@ -1,0 +1,31 @@
+/* src/components/Header.css */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #222;
+  padding: 15px 30px;
+}
+
+.logo {
+  color: #fff;
+  font-size: 1.5rem;
+}
+
+.nav-link {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #bbb;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-link:hover {
+  color: #fff;
+}
+
+.nav-link.active {
+  color: #4cafef; /* Highlight active link */
+  border-bottom: 2px solid #4cafef;
+  padding-bottom: 3px;
+}
